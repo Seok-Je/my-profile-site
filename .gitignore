@@ -1,0 +1,39 @@
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 노드 모듈
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 빌드 결과물
+dist/
+build/
+.next/
+out/
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS 파일
+Thumbs.db
+
+# 번들러 캐시
+.cache/
+.parcel-cache/
+
+# 프로덕션 빌드
+.nuxt/
+.cache/
+.output/
+
+# 기타
+*.log
